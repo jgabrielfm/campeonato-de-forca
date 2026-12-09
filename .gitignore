@@ -1,0 +1,5 @@
+bin/
+dados*.xml
+config.properties
+lib/*.jar
+*.xls

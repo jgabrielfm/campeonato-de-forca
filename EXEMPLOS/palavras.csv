@@ -1,0 +1,87 @@
+0,gato,0,Animal que mia
+0,bola,0,Objeto redondo usado no futebol
+0,casa,0,Lugar onde as pessoas moram
+0,sapo,0,Animal que pula e vive perto da agua
+0,lago,0,Grande massa de agua cercada de terra
+0,pato,0,Ave que faz quack
+0,mesa,0,Movel onde fazemos as refeicoes
+0,rato,0,Animal que o gato persegue
+0,faca,0,Talher usado para cortar
+0,vaca,0,Animal que da leite
+0,uva,0,Fruta pequena usada para fazer vinho
+0,sol,0,Estrela que ilumina o dia
+0,lua,0,Satelite natural da Terra
+0,mar,0,Grande extensao de agua salgada
+0,pao,0,Alimento feito de farinha e assado
+0,dedo,0,Parte da mao
+0,bolo,0,Doce servido em aniversarios
+0,mala,0,Usada para carregar roupas em viagens
+0,rede,0,Usada para descansar e balancar
+0,vela,0,Acende para iluminar e esta no bolo
+0,leao,0,Rei da selva
+0,urso,0,Animal grande e peludo que gosta de mel
+0,ovo,0,A galinha bota
+0,boi,0,Animal de fazenda que da carne
+0,rosa,0,Flor com espinhos
+0,peixe,0,Animal que vive na agua e nada
+0,livro,0,Tem paginas e se le
+0,chave,0,Abre a porta
+0,carro,0,Veiculo de quatro rodas
+0,banana,1,Fruta amarela que o macaco gosta
+0,janela,1,Abertura na parede com vidro
+0,cadeira,1,Movel para sentar
+0,tesouro,1,Os piratas procuram
+0,floresta,1,Lugar com muitas arvores
+0,elefante,1,Animal grande com tromba
+0,abacaxi,1,Fruta tropical com coroa
+0,bicicleta,1,Veiculo de duas rodas movido a pedal
+0,escola,1,Lugar onde os alunos estudam
+0,telefone,1,Serve para ligar para as pessoas
+0,mochila,1,Carregada nas costas com material escolar
+0,guitarra,1,Instrumento musical de cordas eletrico
+0,sorvete,1,Doce gelado
+0,chocolate,1,Doce feito de cacau
+0,biblioteca,1,Lugar com muitos livros
+0,aviao,1,Veiculo que voa
+0,planeta,1,A Terra e um deles
+0,cachorro,1,Melhor amigo do homem
+0,caderno,1,Usado para escrever na escola
+0,martelo,1,Ferramenta para bater pregos
+0,tartaruga,1,Animal lento com casco
+0,girafa,1,Animal de pescoco comprido
+0,computador,1,Maquina usada para programar
+0,montanha,1,Grande elevacao de terra
+0,foguete,1,Veiculo que viaja ao espaco
+0,macaco,1,Primata que gosta de bananas
+0,pirata,1,Navega nos mares procurando tesouros
+0,ventilador,1,Refresca o ambiente girando as pas
+0,relogio,1,Mostra as horas
+0,borboleta,2,Inseto colorido que antes era lagarta
+0,hipopotamo,2,Grande animal africano que vive na agua
+0,caleidoscopio,2,Brinquedo com espelhos e imagens coloridas
+0,refrigerador,2,Eletrodomestico que conserva alimentos gelados
+0,procrastinar,2,Deixar para depois o que deve ser feito agora
+0,extraordinario,2,Algo fora do comum
+0,pneumonia,2,Doenca que afeta os pulmoes
+0,quarentena,2,Isolamento para evitar doencas
+0,ornitorrinco,2,Mamifero australiano que bota ovos
+0,metamorfose,2,Transformacao de forma
+0,jabuticabeira,2,Arvore que da frutos pretos direto no tronco
+0,paralelepipedo,2,Pedra usada em calcamento de ruas
+0,desenvolvedor,2,Profissional que cria programas
+0,encapsulamento,2,Principio da POO que protege os dados da classe
+0,polimorfismo,2,Principio da POO de varias formas
+0,heranca,2,Principio da POO em que uma classe herda de outra
+0,abstracao,2,Principio da POO que mostra so o essencial
+0,algoritmo,2,Sequencia de passos para resolver um problema
+0,interface,2,Contrato que as classes implementam em Java
+0,compilador,2,Traduz o codigo para a maquina
+0,arquitetura,2,Estrutura de um sistema ou de uma construcao
+0,paralelogramo,2,Quadrilatero com lados opostos paralelos
+0,otorrino,2,Medico do ouvido nariz e garganta
+0,laboratorio,2,Lugar de experimentos cientificos
+0,constelacao,2,Grupo de estrelas no ceu
+0,espetaculo,2,Show ou apresentacao publica
+0,termometro,2,Mede a temperatura
+0,exoesqueleto,2,Esqueleto externo de insetos
+0,crocodilo,2,Reptil grande de rios e mandibula forte
