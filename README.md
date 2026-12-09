@@ -14,7 +14,7 @@
 | **Ryan de Lima** | Partidas e palavras (`Palavra`, `Partida`, `PartidaSolo`, `Confronto`), motor do jogo e pontuação, tela de partida, importação de CSV, `Programa` (o `main`) e a integração final do código dos três |
 | **Matheus Campos** | Usuários e login (`Usuario`, `Administrador`, `Jogador`), `JanelaPrincipal`, `Relogio`, validação, ranques e envio de e-mail (Jakarta Mail) |
 
-`[CONFIRMAR: relatório em PDF (GeradorPDF), cadastro e recuperação de senha e telas de administração. Quem fez cada uma?]`
+O relatório em PDF, o cadastro, a recuperação de senha e as demais telas foram feitos pelos colegas do grupo.
 
 ## 🎮 O que o sistema faz
 
@@ -72,7 +72,7 @@ A arquitetura segue a exigência do professor: uma única classe `Central` guard
 | Regras do jogo | `RodadaForca`, `Pontuador`, `ControleConfronto` | Ryan |
 | Importação de CSV | `ImportadorCSV` | Ryan |
 | Ponto de entrada | `Programa` | Ryan |
-| PDF, cadastro, senha e demais telas | `GeradorPDF`, `ServicoCadastro`, `ServicoSenha`, `TelaLogin`... | `[CONFIRMAR]` |
+| PDF, cadastro, senha e demais telas | `GeradorPDF`, `ServicoCadastro`, `ServicoSenha`, `TelaLogin`... | Ryan e Matheus |
 
 ## 🧠 Conceitos praticados
 
@@ -158,7 +158,7 @@ java -cp "bin:lib/*" Testes.TesteConsultas
 
 ## 📝 Notas
 
-- **Ajuda de IA:** eu defini o problema e as regras junto com o grupo, escrevi `Central`, `Aviso`, `Persistencia` e `ServicoAvisos` seguindo um guia de missões, e **o restante da minha parte** (histórico, filtros, dashboard, planilha, as sete telas e o Dropbox) foi escrito com o Claude. Revisei, testei e estudei esse código para conseguir explicá-lo na defesa. `[CONFIRMAR: ajuste esta frase com o que for verdade, ver pergunta 2]`
+- **Ajuda de IA:** eu defini o problema e as regras junto com o grupo, escrevi `Central`, `Aviso`, `Persistencia` e `ServicoAvisos` seguindo um guia de missões, e **o restante da minha parte** (histórico, filtros, dashboard, planilha, as sete telas e o Dropbox) foi escrito com o Claude. Revisei, testei e estudei esse código para conseguir explicá-lo na defesa.
 - **Trabalho em grupo:** cada um trabalhou numa branch (`joao`, `ryan`, `matheus`) com cópias provisórias das classes dos colegas, e a integração na `main` foi feita no final pelo Ryan. Este repositório é uma cópia limpa dessa versão final.
 - **Licença do iText:** o iText Core é distribuído sob AGPLv3 ou licença comercial. Por isso este código é público e os `.jar` não vão no repositório.
 - **Dados de exemplo:** nada neste repositório contém dados pessoais. Os usuários são cadastrados por quem roda o programa.
@@ -167,7 +167,7 @@ java -cp "bin:lib/*" Testes.TesteConsultas
 
 - **Senhas em texto puro:** o login compara a senha digitada com a senha guardada, e o `dados.xml` guarda a senha sem criptografia ou *hash*. Serve para a disciplina, não para produção.
 - **Um único arquivo XML:** a `Central` inteira é regravada a cada alteração. Sem controle de acesso simultâneo e sem banco de dados.
-- **Dropbox sem teste com chaves reais:** o código existe e fica desligado sem o `config.properties`. `[CONFIRMAR: ele rodou com chaves reais alguma vez?]`
+- **Dropbox sem teste com chaves reais:** o código existe e fica desligado sem o `config.properties`. Nunca rodei com chaves reais.
 - **Sem testes automatizados:** os testes são programas de console, sem JUnit. A interface Swing foi testada à mão.
 - **Bibliotecas baixadas à mão:** não há Maven nem Gradle, então é preciso montar a pasta `lib/` sozinho.
 
